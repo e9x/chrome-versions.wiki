@@ -4,7 +4,7 @@ These scripts will form possible recovery image structures (counting down mass p
 
 ## Algorithm
 
-See [Chrome OS - Bruteforce Algorithm](./Chrome%20OS%20-%20Bruteforce%20Algorithm.py)
+See [Chrome OS - Bruteforce Algorithm](./Chrome%20OS%20-%20Bruteforce%20Algorithm.py).
 
 ## Quickstart
 
