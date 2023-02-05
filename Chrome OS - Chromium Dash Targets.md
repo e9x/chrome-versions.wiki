@@ -11,15 +11,14 @@ Skip to step 4 if you've already initialized everything.
 1. Clone the repository
 
 ```sh
-$ git clone https://github.com/e9x/chrome-versions.git
-> Cloning into chrome-versions...
-$ cd chrome-versions
+git clone https://github.com/e9x/chrome-versions.git
+cd chrome-versions
 ```
 
 2. Install dependencies
 
 ```sh
-$ npm install
+npm install
 ```
 
 3. Initialize the database
@@ -27,13 +26,13 @@ $ npm install
 This will erase the previous database, if it exists.
 
 ```sh
-$ npm run init
+npm run init
 ```
 
 4. Run the crawler
 
 ```sh
-$ npm run crawlTargets
+npm run crawlTargets
 ```
 
 This data can be found in the `cros_target` and `cros_brand` tables in `dist/chrome.db`.

@@ -30,15 +30,14 @@ From here, skip to step 5 if you've already initialized everything.
 2. Clone the repository
 
 ```sh
-$ git clone https://github.com/e9x/chrome-versions.git
-> Cloning into chrome-versions...
-$ cd chrome-versions
+git clone https://github.com/e9x/chrome-versions.git
+cd chrome-versions
 ```
 
 3. Install dependencies
 
 ```sh
-$ npm install
+npm install
 ```
 
 4. Initialize the database (if you haven't)
@@ -46,13 +45,13 @@ $ npm install
 This will erase the previous database, if it exists.
 
 ```sh
-$ npm run init
+npm run init
 ```
 
 5. Run the crawler
 
 ```sh
-$ npm run crawlBlog <YOUR API KEY>
+npm run crawlBlog <YOUR API KEY>
 ```
 
 You now have 1-2 decades of Chrome OS builds. This data can be found in the `cros_build` table in `dist/chrome.db`.

@@ -11,15 +11,14 @@ See [Chrome OS - Bruteforce Algorithm](./Chrome%20OS%20-%20Bruteforce%20Algorith
 1. Clone the repository
 
 ```sh
-$ git clone https://github.com/e9x/chrome-versions.git
-> Cloning into chrome-versions...
-$ cd chrome-versions
+git clone https://github.com/e9x/chrome-versions.git
+cd chrome-versions
 ```
 
 2. Install dependencies
 
 ```sh
-$ npm install
+npm install
 ```
 
 3. Initialize the database (if you haven't)
@@ -27,7 +26,7 @@ $ npm install
 This will erase the previous database, if it exists.
 
 ```sh
-$ npm run init
+npm run init
 ```
 
 4. Go through all the appropriate scripts in this wiki to produce the required: Chrome OS targets, Chrome OS builds
@@ -35,11 +34,11 @@ $ npm run init
 5. Run the bruteforcer
 
 ```sh
-$ npm run bruteforce <board name>
+npm run bruteforce <board name>
 ```
 
 If you are unsure of what board to bruteforce or are producing a database, bruteforce them all.
 
 ```sh
-$ npm run bruteforceAll
+npm run bruteforceAll
 ```
