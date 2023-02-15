@@ -66,5 +66,5 @@ Stats involved in the making of v1.0.1:
 - 118626 **real** requests (requests that may have been retried due to the initial failing)
 
 ```sh
-npm run bruteforceAll
+npm run bruteforce
 ```
