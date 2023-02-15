@@ -47,13 +47,7 @@ npm run crawlDash
 npm run crawlRecovery
 ```
 
-8. Run the Chromium Dash target crawler
-
-```sh
-npm run crawlTargets
-```
-
-9. Run the bruteforcer
+8. Run the bruteforcer
 
 This command will exhaust the following resources:
 
