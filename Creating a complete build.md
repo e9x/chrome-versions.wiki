@@ -15,12 +15,18 @@ cd chrome-versions
 npm install
 ```
 
-3. Initialize the database (if you haven't)
+3. ~~Initialize the database (if you haven't)~~
 
-This will erase the previous database, if it exists.
+~~This will erase the previous database, if it exists.~~
+
+~~`npm run init`~~
+
+3. Download the latest database
+
+Each new database release is based on the last release, due to some scraped assets serving data that's only available at that time (recovery.json)
 
 ```sh
-npm run init
+npm run download
 ```
 
 4. Add manual builds to the database
