@@ -68,5 +68,5 @@ Stats involved in the making of v1.0.1:
 You may want to pass `SKIP_CHECK_REDUNDANCY=true` when updating the database.
 
 ```sh
-npm run bruteforce
+go run ./scripts/bruteforce
 ```
